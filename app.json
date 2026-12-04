@@ -1,0 +1,17 @@
+{
+  "name": "cmmn-lens",
+  "version": "0.1.0",
+  "displayName": "CMMN Lens",
+  "description": "See the Flowable CMMN case model, BPMN process, DMN decision or form-js form you are working on in an interactive viewer in your browser. The agent opens the viewer, keeps it in step with every change, validates each edit and highlights what it changed. You can select elements to point at them, and edit and save in the viewer. Uses the open source cmmn-lens MCP server (MIT) with bpmn-js, cmmn-js, dmn-js and form-js.",
+  "author": "iWorks Emerging Tech — Case Management",
+  "skills": [
+    "skills/cmmn-viewer"
+  ],
+  "mcpServers": {
+    "cmmn-lens": {
+      "command": "npx",
+      "args": ["--yes", "@jylups/cmmn-lens-server@0.5.0"],
+      "disabled": false
+    }
+  }
+}
